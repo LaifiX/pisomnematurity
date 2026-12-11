@@ -86,7 +86,7 @@
         <ol class="hp-install-steps">
           <li>V&nbsp;lište prehliadača ťukni na&nbsp;ikonu <strong>Zdieľať</strong> (štvorček so&nbsp;šípkou nahor).</li>
           <li>Posuň ponuku nižšie a&nbsp;vyber možnosť <strong>Pridať na&nbsp;plochu</strong>.</li>
-          <li>Potvrď ťuknutím na&nbsp;<strong>Pridať</strong>&nbsp;– ikona <strong>Písomné maturity</strong> sa&nbsp;objaví priamo na&nbsp;ploche.</li>
+          <li>Potvrď ťuknutím na&nbsp;<strong>Pridať</strong>&nbsp;– ikona <strong>Písomné maturity SJL</strong> sa&nbsp;objaví priamo na&nbsp;ploche.</li>
         </ol>`;
     }
     if (isAndroid) {
@@ -94,7 +94,7 @@
         <ol class="hp-install-steps">
           <li>Ťukni na&nbsp;ponuku prehliadača <strong>⋮</strong> (tri bodky v&nbsp;rohu obrazovky).</li>
           <li>Vyber možnosť <strong>Inštalovať aplikáciu</strong> alebo <strong>Pridať na&nbsp;plochu</strong>.</li>
-          <li>Potvrď pridanie&nbsp;– na&nbsp;ploche telefónu pribudne ikona <strong>Písomné maturity</strong>.</li>
+          <li>Potvrď pridanie&nbsp;– na&nbsp;ploche telefónu pribudne ikona <strong>Písomné maturity SJL</strong>.</li>
         </ol>`;
     }
     if (isMacSafari) {
@@ -102,13 +102,13 @@
         <ol class="hp-install-steps">
           <li>V&nbsp;hornej lište prehliadača Safari klikni na&nbsp;<strong>Súbor</strong>.</li>
           <li>Vyber možnosť <strong>Pridať do&nbsp;Docku…</strong> a&nbsp;potvrď tlačidlom <strong>Pridať</strong>.</li>
-          <li>Aplikácia <strong>Písomné maturity</strong> sa&nbsp;uloží do&nbsp;Docku a&nbsp;otvorí sa&nbsp;vo&nbsp;vlastnom okne.</li>
+          <li>Aplikácia <strong>Písomné maturity SJL</strong> sa&nbsp;uloží do&nbsp;Docku a&nbsp;otvorí sa&nbsp;vo&nbsp;vlastnom okne.</li>
         </ol>`;
     }
     return `
       <ol class="hp-install-steps">
         <li>V&nbsp;prehliadači <strong>Chrome</strong> alebo <strong>Edge</strong> klikni na&nbsp;ikonu <strong>Inštalovať</strong> vpravo v&nbsp;adresnom riadku (alebo otvor menu <strong>⋮ → Uložiť a&nbsp;zdieľať → Inštalovať stránku ako aplikáciu</strong>).</li>
-        <li>Potvrď tlačidlom <strong>Inštalovať</strong>&nbsp;– na&nbsp;ploche a&nbsp;v&nbsp;ponuke Štart pribudne ikona <strong>Písomné maturity</strong>.</li>
+        <li>Potvrď tlačidlom <strong>Inštalovať</strong>&nbsp;– na&nbsp;ploche a&nbsp;v&nbsp;ponuke Štart pribudne ikona <strong>Písomné maturity SJL</strong>.</li>
         <li>Vo&nbsp;<strong>Firefoxe</strong> si môžeš stránku pridať na&nbsp;plochu pretiahnutím ikony vľavo v&nbsp;adresnom riadku priamo na&nbsp;pracovnú plochu.</li>
       </ol>`;
   }
@@ -274,7 +274,7 @@
     deferredPrompt = null;
     closeInstallModal();
     syncInstallButtons();
-    showToast('Aplikácia Písomné maturity bola pridaná na plochu.');
+    showToast('Aplikácia Písomné maturity SJL bola pridaná na plochu.');
   });
 
   document.addEventListener('click', async (e) => {

@@ -1,7 +1,7 @@
 // Service worker pre offline režim a nainštalovanú aplikáciu (Pridať na plochu).
 // Stránky: najprv sieť (študent vždy dostane najnovšie opravy), offline sa použije uložená kópia.
 // Po prvom otvorení ľubovoľnej stránky sa na pozadí potichu pred-uložia všetky ročníky, slohy, štýly, slovenské písma a obrázky ukážok.
-const CACHE = 'pisomnematurity-v16';
+const CACHE = 'pisomnematurity-v17';
 const WARM_MARKER = '/__offline-warm-done';
 
 const CORE_SHELL = [
